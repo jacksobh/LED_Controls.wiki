@@ -1,3 +1,19 @@
+<H1>INTERNET CONTROLLED LED LIGHTS</H1>
+
+***
+
+
+For my project for my ECE 387 class I created my own Arduino Weather Station that provides data to a web server made on the Arduino Uno itself. The first thing I did to create this was to build a web server so I can view the data anywhere in my house. To attach my arduino to my router- so I could access data wirelessly- I used an Ethernet shield for my arduino. The ethernet shield is then connected to the back of the router, which sends the data via LAN.
+
+The next challenge was adding the sensors to make a weather station. Adding the sensors were relatively simple due to using the DHT22 sensor and an ordinary photoresistor. Adding the DHT22 sensor was easy, the sensor has four pins but it only uses three of them. The pins are VCC, Data, and GND. To use the photoresistor one has to use a voltage divider to receive an analog input for the arduino to use.
+
+
+
+
+
+
+
+
 THis is my home site for my Internet connected LED lights. 
 
 Features...
