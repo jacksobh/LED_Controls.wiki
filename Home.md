@@ -17,4 +17,5 @@ What is used...
 - Resistors
 - 12V power supply
 
-
+![Circuit](https://www.dropbox.com/s/0vg8sc45e0s0ieh/CircuitDesign.PNG?dl=0)
+[PCB](https://www.dropbox.com/s/vi420gmwqu5ftj7/CircuitPic.PNG?dl=0)
