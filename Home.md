@@ -18,7 +18,7 @@ What is used...
 - 12V power supply
 
 ![Circuit](https://cloud.githubusercontent.com/assets/17479385/14998950/5d026994-1154-11e6-845e-fca5b9719168.PNG)
-[PCB](https://cloud.githubusercontent.com/assets/17479385/14998951/5d02b5a2-1154-11e6-83f7-ca01cbfde2d9.PNG)
+![PCB](https://cloud.githubusercontent.com/assets/17479385/14998951/5d02b5a2-1154-11e6-83f7-ca01cbfde2d9.PNG)
 
 Total Prices
 Arduino - $35.00
