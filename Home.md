@@ -17,7 +17,7 @@ What is used...
 - Resistors
 - 12V power supply
 
-![Circuit](https://www.dropbox.com/s/0vg8sc45e0s0ieh/CircuitDesign.PNG?dl=0)
+![Circuit](https://cloud.githubusercontent.com/assets/17479385/14998950/5d026994-1154-11e6-845e-fca5b9719168.PNG)
 [PCB](https://www.dropbox.com/s/vi420gmwqu5ftj7/CircuitPic.PNG?dl=0)
 
 Total Prices
