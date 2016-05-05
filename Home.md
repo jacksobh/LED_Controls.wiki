@@ -1,17 +1,20 @@
 <H1>INTERNET CONTROLLED LED LIGHTS</H1>
 
 ***
+<H2>What Do They Do?</H2>
+
+Internet controlled lights, are pretty self explanatory. These lights are fully controllable through LAN. The user logs into a website which has buttons to fully control the particular LED light strips. The user can choose the color and the brightness of the strip depending on his or her mood. The LEDs have already assigned commands such as a Relaxed Mood, Watching TV Mood, Underwater Mood, and more.
 
 
-For my project for my ECE 387 class I created my own Arduino Weather Station that provides data to a web server made on the Arduino Uno itself. The first thing I did to create this was to build a web server so I can view the data anywhere in my house. To attach my arduino to my router- so I could access data wirelessly- I used an Ethernet shield for my arduino. The ethernet shield is then connected to the back of the router, which sends the data via LAN.
-
-The next challenge was adding the sensors to make a weather station. Adding the sensors were relatively simple due to using the DHT22 sensor and an ordinary photoresistor. Adding the DHT22 sensor was easy, the sensor has four pins but it only uses three of them. The pins are VCC, Data, and GND. To use the photoresistor one has to use a voltage divider to receive an analog input for the arduino to use.
-
+<H2>Background</H2>
+The reason I wanted to create these controllable LED lights were to learn more about Pulse Width Modulation (PWM) using an Arduino so that I can be able work with LEDs in a bigger scale such as setting brightness and color. Also, as a personal problem I have a bad tendency to go to bed with the lights still on or I forget to turn my lights off, causing an inconvenience and wasted energy. With lights controlled through my internet connected device such as my phone, I will no longer have to get out of bed to turn my lights off nor will I waste energy by leaving my lights on while I am away. 
 
 
 
+<H2>How does it work</H2>
 
-
+<H3>Circuit</H3>
+To start this project I created my circuit first before adding features. 
 
 
 THis is my home site for my Internet connected LED lights. 
