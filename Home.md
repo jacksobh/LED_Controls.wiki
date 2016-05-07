@@ -11,34 +11,9 @@ Not only do Intelligent Lights omit Light switches, they also offer full color l
 <H6> Picture from Anukampa Group Blog- http://blog.anukampagroup.com/page/5/</H6>
 
 <H2>Background</H2>
-The reason I wanted to create these Intelligent Lights were to learn more about Pulse Width Modulation (PWM) using an Arduino so that I can be able work with LEDs in a bigger scale such as setting brightness and color. Also, as a personal problem I have a bad tendency to go to bed with the lights still on or I forget to turn my lights off, causing an inconvenience and wasted energy. With lights controlled through my internet connected device such as my phone, I will no longer have to get out of bed to turn my lights off nor will I waste energy by leaving my lights on while I am away. 
 
-Features...
-- LED
-- Internet connected
-- Change colors
-- Dimmable lights
-- Change lighting output with ambient light.
+The reason I wanted to create these Intelligent Lights were to learn more about Pulse Width Modulation (PWM) using an Arduino so that I can work with LEDs in a bigger scale such as setting brightness and color. Also, this project allowed me to learn more about IoT (Internet of Things) which is becoming more and more popular as people want full control of their homes.
 
-What is used...
--Arduino
-- ethernet shield
-- N-Channel MOSFETS
-- Created Circuit Board
-- LED Light Strip
-- Light Sensor
-- Resistors
-- 12V power supply
+As a personal problem I have a bad tendency to go to bed with the lights still on or I forget to turn my lights off, causing an inconvenience and wasted energy. With lights controlled through the internet, I am able to turn my lights on or off through my internet connected device such as my phone. This means I will no longer have to get out of bed to turn my lights off nor will I waste energy by leaving my lights on while I am away. 
 
-
-![PCB](https://cloud.githubusercontent.com/assets/17479385/14998951/5d02b5a2-1154-11e6-83f7-ca01cbfde2d9.PNG)
-
-Total Prices
-Arduino - $35.00
-Ethernet Shield - $30.00
-LED Strip - $19.99
-MOSFET - $9.99 x10
-Circuit Board - $35.81 x3 from OSH Park
-Items for one project = $34.94
-Total = $130.79 
 
