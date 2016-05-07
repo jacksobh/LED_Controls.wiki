@@ -19,21 +19,27 @@ To start this project I created my circuit first before adding features. In figu
 Next was to add a photoresistor to my circuit. This was done by using one photoresistor and one 1.5k Ohm resistor in parallel. To measure the ambient light I added a wire between the photoresistor and the resistor to make a voltage divider. When the light changes the photoresistor will either add resistance or decrease resistance, thus changing the voltage between both resistors. that voltage is then being sent to an analog input on the Arduino Uno for it to convert the voltage to usable values. 
 
 As a side note, make sure both grounds are connected together. 
-<H4>PCB B
+
+
+<H4>PCB</H4><br>
+When I created the circuit on a breadboard, I had the problems of too many wires which made it hard to debug. My solution to this issue was to create a PCB with Eagle. In Figure 5 one can see my design. Unfortunately, my parts to solder on the PCB didn't arrive in time for me to use my PCB in the final video which you can see on this web page. 
+
+
 
 ![Circuit](https://cloud.githubusercontent.com/assets/17479385/14998950/5d026994-1154-11e6-845e-fca5b9719168.PNG)<br>
-
-Figure 1
+Figure 1 - Circuit Design
 
 ![MOSFET](https://cloud.githubusercontent.com/assets/17479385/15060111/c263d898-12f5-11e6-9561-0ae3519868ea.jpg)<br>
-Figure 2
+Figure 2 - N Channel MOSFET
 
 ![Photoresistor](https://cloud.githubusercontent.com/assets/17479385/15060107/c2630ab2-12f5-11e6-8a11-5ef8bb649b7f.jpg)<Br>
-Figure 3
+Figure 3 -Photoresistor
 
 ![LED STRIP](https://cloud.githubusercontent.com/assets/17479385/15060112/c26d5364-12f5-11e6-8ee4-cb9d201d7e3c.JPG)<br>
 Figure 4 - LED Strip
 
+![PCB](https://cloud.githubusercontent.com/assets/17479385/14998951/5d02b5a2-1154-11e6-83f7-ca01cbfde2d9.PNG)<br>
+Figure 5 - PCB
 THis is my home site for my Internet connected LED lights. 
 
 Features...
