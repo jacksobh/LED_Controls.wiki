@@ -42,4 +42,3 @@ Circuit Board - $35.81 x3 from OSH Park
 Items for one project = $34.94
 Total = $130.79 
 
-[![Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/Wz1mOuHQsPc)
