@@ -1,3 +1,3 @@
 Here is a YouTube Link to my finished project-<br>
 
-[![Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/Wz1mOuHQsPc)
+[![Video](https://cloud.githubusercontent.com/assets/17479385/15060108/c26327b8-12f5-11e6-9d5a-bb12c914d0a2.png)](https://youtu.be/Wz1mOuHQsPc)
